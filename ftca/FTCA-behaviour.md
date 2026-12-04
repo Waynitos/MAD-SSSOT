@@ -120,3 +120,17 @@ notes: Weekly digest auto-fired by Scheduled Task (5th consecutive week — 5-we
 - Patterns flagged: Claude Design artifact unused (8 weeks, HIGH — ESCALATED week 4); Morning brief skill never triggered (8 weeks, HIGH — ESCALATED week 4); Artifact database capability unused (8 weeks, MED); Manual project setup step still unautomated (ongoing); PHONICSPlus + Design combo recommendation carried over fifth consecutive week without action
 - Wins noted: Scheduled Tasks auto-fired correctly five consecutive weeks (5-week streak — new record); GitHub pipeline stable across all recent sessions (read + create_or_update_file both working); PLU branding tokens correctly applied; MAD pipeline language-agnostic confirmed; RMAD pipeline end-to-end confirmed
 - Recommendation issued: Claude Design artifact gap has now escalated to week 4 — if Design type is not listed in next session, raise as formal feedback to Anthropic; morning brief skill: trigger once this week to establish habit or remove from watch list; PHONICSPlus + Design combo: combine both in the next visual output task
+
+## 2026-12-04 | Project: FTCAgent PROJECT (FTCA) | Session: Weekly FTCA Review (auto — Scheduled Task)
+features-used: GitHub file read (gh API + git), GitHub file update (git push), Artifact (HTML popup publish), PHONICSPlus tokens applied, Scheduled Tasks (session triggered by schedule)
+features-observed-unused: Claude Design artifact, Artifact database (db), Claude in Chrome, Morning brief skill, Sheets artifact
+patterns-flagged: Claude Design artifact unused 9 consecutive weeks (HIGH — ESCALATED week 5); Morning brief skill unused 9 consecutive weeks (HIGH — ESCALATED week 5); Artifact database capability unused 9 weeks (MED); PHONICSPlus + Design combo recommendation carried over sixth consecutive week without action
+alerts-fired: GAP/Claude Design artifact (9 weeks, HIGH — ESCALATED week 5); GAP/Morning brief skill (9 weeks, HIGH — ESCALATED week 5); GAP/Artifact database capability (9 weeks, MED)
+tools-used: gh API, git push, Artifact (HTML publish)
+ai-apps-active: Claude (primary)
+notes: Weekly FTCA auto-fired by Scheduled Task (6th consecutive week — 6-week auto-fire streak confirmed, new record). Branded popup report published as Artifact using PHONICSPlus tokens. Trend assessed as plateauing — same 3 features unused for 9 consecutive weeks. Push notification sent to Waynito.
+
+## OBSERVATION 2026-12-04
+- Patterns flagged: Claude Design artifact unused (9 weeks, HIGH — ESCALATED week 5); Morning brief skill never triggered (9 weeks, HIGH — ESCALATED week 5); Artifact database capability unused (9 weeks, MED); Manual project setup step still unautomated (ongoing); PHONICSPlus + Design combo recommendation carried over sixth consecutive week without action
+- Wins noted: Scheduled Tasks auto-fired correctly six consecutive weeks (6-week streak — new record); GitHub pipeline stable; PHONICSPlus tokens correctly applied to Nov 20 and Nov 21 artifacts; MAD pipeline language-agnostic confirmed; RMAD pipeline end-to-end confirmed; PLU v1.2 three-layer routing live and stable
+- Recommendation issued: In next live session check whether Claude Design artifact type is listed — if yes, use it with PHONICSPlus tokens for any visual output to close two HIGH alerts in one move; if not listed, raise formal feedback to Anthropic; also trigger Morning Brief skill once to break 9-week gap or formally retire it from the watch list
