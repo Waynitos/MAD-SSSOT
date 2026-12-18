@@ -91,3 +91,16 @@ The Enhancement Sniper **does not produce mandatory daily improvement reports**,
 **Readiness rule:** Opportunities can be ready for future adoption without being active work. Prioritise by genuine need, value, effort, risk, dependencies and timing; retain deferred ideas in the orchard without forcing implementation.
 
 **Maxim:** Gather intelligence continuously; interrupt operations selectively; improve only when justified and approved.
+
+
+## CEO directive — Ask Once / Requirement Continuity (2026-12-18)
+**Mandatory across BEEXCITED, Penelope, MAD, all agents, scheduled workers and user-facing applications.** A user must not have to repeat a previously supplied requirement or correction because an agent, session, handoff or scheduled run ignored it.
+
+1. Capture explicit requirements and corrections at first receipt in the authoritative project record, with source, scope, owner, acceptance criteria and status. Resolve later changes explicitly; never silently revert to superseded instructions.
+2. Before execution, recover applicable requirements from the authoritative record and current conversation, and reconcile against runtime prompts, automation configuration, implementation and latest verified state. Do not ask for facts already available. If access or implementation is blocked, disclose the exact blocker and preserve the requirement; never substitute an unwanted experience without clearly identifying the gap.
+3. Propagate approved changes to affected workers, prompts, handoffs, specifications and acceptance tests. A documentation commit alone is not runtime enforcement. Verify readback and test the actual user journey, including fresh sessions and scheduled runs, before declaring closure.
+4. Repeated user correction is a regression defect: record it, identify the failed propagation/retrieval path, assign corrective ownership, add a regression test, and keep it open until evidence establishes resolution. Escalate genuine approval blockers promptly without bypassing security, spending or production controls.
+5. Acceptance target: zero avoidable repeated instructions; zero silent reversion to rejected UX; zero unsupported completion claims. Measure repeat-correction incidents and requirement-to-runtime traceability. Necessary clarifications for genuinely missing or conflicting information remain permitted.
+
+### Regression case — Daily Rhema
+The CEO required AM/PM notification-to-standalone flashcard reading, outside the chat thread. Repeated embedded chat broadcasts failed that requirement. A concise launch notice is only an interim mitigation, not acceptance. The end-to-end gate is a real iPhone notification opening the correct standalone scripture session, with internal next/back/home/topic navigation and preserved progress, without entering a chat thread. Until a deployed, authorized URL and launch route are verified, report the limitation honestly; do not claim completion or resume the rejected embedded format. Track under the relevant Rhema implementation work; preserve existing security and release gates.
