@@ -1,5 +1,5 @@
 # Daily Bible Cross-Reference Reading Project — Spec
-_Last updated: 2026-11-01_
+_Last updated: 2026-12-19_
 
 This document is the authoritative spec for the Daily Bible Cross-Reference Reading Project.
 Any session working on this project must read this before making changes.
@@ -10,10 +10,10 @@ Source of architectural decisions: SSA from RMAD in runs/Daily-Bible-CrossRef-Re
 
 ## Entry point
 
-- Phase 1: Claude Project (custom instructions + conversation or memory for progress).
-- User opens the Project and requests “today’s reading” or “next day”.
-- Optional: scheduled Automation that posts the day’s set.
-- Later phases: simple web flashcard UI or app.
+- Required current delivery: a standalone, mobile-friendly Rhema flashcard web reader/app outside chat. The prior Claude Project/chat reader is legacy, not the scheduled broadcast delivery surface.
+- Morning/evening scheduled notifications contain only a short launch notice and a verified OPEN RHEMA link to the correct current standalone session. Chat notifications cannot be claimed to open an external app directly; the verified link is the supported launch action.
+- If a deployed, authorized reader URL and session routing cannot be verified, issue only a concise availability notice. Never substitute embedded chat cards, scripture excerpts, extract tables, selection prompts, or external scripture-source links in the scheduled broadcast.
+- Preserve Day 003 (Genesis 3) until the user explicitly advances; preserve selections and progress. Standalone implementation and persistent routing are not yet verified. Track [regression #17](https://github.com/Waynitos/MAD-SSSOT/issues/17) until fresh-session and scheduled AM/PM physical iPhone acceptance tests pass. No unsupported completion claims or unapproved deployment/security/spending changes.
 
 ### Locked entry-point card (2026-11-01)
 
@@ -27,7 +27,7 @@ Source of architectural decisions: SSA from RMAD in runs/Daily-Bible-CrossRef-Re
 - Reserved thicker dark base for future phewphonics brand mark (position and style to be revisited).
 - Last card of any sequence offers NEXT and HOME (HOME returns to this entry-point card).
 
-## Step-by-step flow
+## Step-by-step flow (inside the standalone reader)
 
 1. Determine current day index (start: day 1 = Genesis 1). Persist in Project memory or user state.
 2. Load the OT chapter for the day (sequential from Genesis 1 onward).
