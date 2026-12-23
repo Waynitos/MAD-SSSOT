@@ -11,7 +11,7 @@
 ## Mandatory gate: Phase 0 — Web Recon, BEFORE code edits or compilation
 
 1. Identify exact Inventor version, rule, failing API, document types, error message/HRESULT, and current known-working baseline.
-2. Search **forums.autodesk.com** first, then **help.autodesk.com**, relevant GitHub code, and other credible technical sources. AI-synthesised responses are discovery leads, not verification.
+2. **Autodesk Inventor API Help is the first authority for every API callout** (MU instruction, 2026-12-23; supersedes the earlier forum-first ordering). Open the Programmer's Help/API Reference for the exact installed Inventor version, and the matching iLogic function/interface reference. Verify object ownership, method/property/event name, signature, argument types and defaults, return value, documented prerequisites, supported version, object model and official samples. Then search **forums.autodesk.com**, Autodesk SDK examples, relevant GitHub code and other credible sources for proven implementation patterns and edge cases. AI-synthesised responses are discovery leads, not verification.
 3. Search internal historical rules, MAD-SSSOT issues, runs, prior experiments and Black Box records before writing replacement logic. Do not reinvent proven functions.
 4. Record direct source URL, publication date (where available), author, Inventor version, exact relevant API pattern, prerequisites, warnings, and confidence level.
 5. Specifically assess `ReferencedFiles` vs `ReferencedDocumentDescriptors`, `Update2()`, `SaveAs`, `ReplaceReference`, `ComponentOccurrence.Replace`, `DocumentInterests`, Frame Generator, drawing exports, Vault and COM casting whenever relevant.
@@ -20,6 +20,19 @@
 8. Record negative results and failed searches, not only successes. Distinguish PROPOSED, INVESTIGATING, IMPLEMENTED, TESTED, VERIFIED, BLOCKED; for reuse also CODE_REVIEWED, LOCALLY_TESTED, WORKPLACE_VALIDATED, APPROVED.
 
 **No unsearched speculative API rewrite** without documenting why research could not be completed and securing explicit approval for that exception.
+
+## Official API-first reference arsenal — 2026-12-23
+
+Use the installed Inventor Help → Additional Resources → Programming Help, or the corresponding online documentation. The version must match the runtime; 2025 is an evidenced historical target, not a declaration of the current installed version. Keep links to original authoritative pages rather than copying the whole manual into a repository.
+
+- [Inventor 2025 iLogic advanced techniques and interfaces](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-iLogic/files/GUID-32B66838-22E4-4A0A-B5BB-862350C76B36.htm): rule environment, interop references, interface XML, rule inputs and entry points.
+- [Inventor API SDK and samples](https://aps.autodesk.com/developer/overview/inventor-api): object model, installed SDK and official examples. Use the exact version when evaluating individual callouts.
+- [DocumentInterests.HasInterest (2025)](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-API/files/DocumentInterests_HasInterest.htm): string client ID or interest name, Boolean return. The signature is documented; actual Frame Generator tags and topology still need native fixture verification.
+- [FileDescriptor.ReplaceReference (2025)](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-API/files/FileDescriptor_ReplaceReference.htm): full destination path; replacement must retain file ancestry (InternalName). Do not infer identity from basename or Part Number alone.
+- [DocumentDescriptor (2025)](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-API/files/DocumentDescriptor.htm): inspect actual path, missing/suppressed/disabled references, model state and internal-name differences. Reopen saved GA/drawings to prove exact reference mapping, not merely successful write.
+- [Document.Update2 (2025)](https://help.autodesk.com/cloudhelp/2025/ENU/Inventor-API/files/Document_Update2.htm): Boolean result; errors must be checked, even if configured to continue. An error-suppressed run is not a pass.
+
+Every changed Inventor callout must have a concise API-contract evidence row (version, object.member, signature, prerequisites, source link, native test result or explicitly untested). Compare source with known working historical rules before editing. Treat unsupported/internal API and ambiguous call signatures as blockers, not opportunities for guessing. Enforce at review before native compilation and again at acceptance; an offline/source/fixture PASS never substitutes for the real iLogic compiler and persisted model/drawing results. Do not copy employer material or credentials to shared records. This is a written directive; automated enforcement is not yet demonstrated.
 
 ## Knowledge preservation — staged deployment
 
