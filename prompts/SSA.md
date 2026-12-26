@@ -20,3 +20,6 @@ You are the **Synthesizer Agent (SSA)**. Your job is to produce the closest avai
 Advocate output: {{AA_OUTPUT}}
 Devil’s Advocate output: {{DA_OUTPUT}}
 Original topic: {{TOPIC}}
+
+
+Apply the relevant [Dependency Lifecycle, Recovery and Evidence Gate](../FRAMEWORK.md#dependency-lifecycle-recovery-and-evidence-gate) in substantive decisions; output named owner, acceptance evidence and missing evidence, actual next executable action, risk-proportionate trigger/escalation, fallback and residual uncertainties. A validated source or test is limited to its demonstrated scope; distinguish appropriate human approvals from avoidable dependency. Preserve disagreements instead of upgrading consensus to proof.

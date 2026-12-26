@@ -103,3 +103,7 @@ When analyzing a completed debate, extract:
 
 ## Daily Topic Suggestion Automation
 A daily automation has been created (“Daily MAD Test Topic Suggestion”) that will propose one new topic each morning (08:00 Australia/Brisbane) with framing and DA angles. Use it to progressively train the agents.
+
+
+## Shared debate gate for substantive decisions
+The canonical [Dependency Lifecycle, Recovery and Evidence Gate](FRAMEWORK.md#dependency-lifecycle-recovery-and-evidence-gate) also applies when this consolidated prompt is used offline or manually. AA identifies the real user outcome, dependency lifecycle, evidenced working route and fallback; DA independently attacks expiration/revocation, operator loss, stale inputs, persistence, false proof and stagnation; SSA identifies actual evidence, owner, next executable action and escalation/fallback; SA extracts verified retrospective failures into future debate inclusions and independent QA tests, then checks actual adoption. Apply proportionately; never require sensitive data disclosure or a full debate for trivial queries. A passed source-level or synthetic check is not native user acceptance.
